@@ -1,0 +1,180 @@
+/* Gli stessi colori dell'app (app/src/commonMain/kotlin/ordo/app/Tema.kt): carta e inchiostro, rubriche in rosso. */
+:root {
+  color-scheme: light dark;
+  --sfondo: #fbf8f1;
+  --inchiostro: #2b2118;
+  --rubrica: #9b2d20;
+  --barra: #f3ede1;
+  --linea: #e2d8c6;
+  --tenue: #6b5d4f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sfondo: #1b1612;
+    --inchiostro: #ece4d3;
+    --rubrica: #e2765f;
+    --barra: #262019;
+    --linea: #3a3028;
+    --tenue: #b3a893;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--sfondo);
+  color: var(--inchiostro);
+  font-family: ui-serif, "New York", Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.testata {
+  background: var(--barra);
+  border-bottom: 1px solid var(--linea);
+}
+
+.testata .riga {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0.75rem 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.nome {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--inchiostro);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nome img {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.45rem;
+}
+
+.lingua {
+  font-size: 0.95rem;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 16px 2.5rem;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--rubrica);
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 1.9rem;
+  margin: 0.5rem 0 1rem;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin: 2.25rem 0 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--linea);
+}
+
+h1 + h2 {
+  border-top: none;
+  padding-top: 0;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin: 1.5rem 0 0.25rem;
+}
+
+a {
+  color: var(--rubrica);
+  text-underline-offset: 0.15em;
+}
+
+ul,
+ol {
+  padding-left: 1.4rem;
+}
+
+li {
+  margin: 0.3rem 0;
+}
+
+.introduzione {
+  font-size: 1.2rem;
+}
+
+.voci {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+  border: 1px solid var(--linea);
+  border-radius: 0.75rem;
+  background: var(--barra);
+}
+
+.voci li {
+  margin: 0;
+  border-top: 1px solid var(--linea);
+}
+
+.voci li:first-child {
+  border-top: none;
+}
+
+.voci a {
+  display: block;
+  padding: 0.85rem 1rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.voci span {
+  display: block;
+  color: var(--tenue);
+  font-weight: normal;
+  font-size: 0.95rem;
+}
+
+.recapito {
+  font-size: 1.15rem;
+  overflow-wrap: anywhere;
+}
+
+.interfaccia {
+  font-style: italic;
+}
+
+footer {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.25rem 16px 2.5rem;
+  border-top: 1px solid var(--linea);
+  color: var(--tenue);
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: var(--tenue);
+}
